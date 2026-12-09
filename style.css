@@ -14,13 +14,13 @@ body{
 .sidebar{
     background-color:red;
     width:340px;
-    border-radius: 1rem;/* 1rem=16px*/
+    border-radius: 1rem;
     background-color: #0000;
     margin-right:05rem;    
 }
 .main-content{
     background-color:#121212;
-    flex:1;  /*remaining space for me*/
+    flex:1;  
     border-radius: 1rem;
     overflow:auto;
     padding:0 1.5rem 0 1.5rem;
@@ -204,16 +204,16 @@ a{
 }
 .album{
     width:25%;
-    /* background-color:pink ; */
+    
 
 }
 .player{
     width:50%;
-    /* background-color: orange; */
+   
 }
 .controls{
     width:25%;
-    /* background-color: green; */
+    
 }
 .player-controls{
     display:flex;
